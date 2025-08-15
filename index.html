@@ -1,0 +1,250 @@
+<!DOCTYPE html><html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>1win Cüzdan – Klon</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#121a2a;
+      --card-2:#0f1726;
+      --text:#e7eefc;
+      --muted:#9aa7c2;
+      --accent:#1b8cff;
+      --green:#19b45b;
+      --plus:#1fda6b;
+      --divider:#1d2740;
+      --shadow:0 12px 24px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background:radial-gradient(1200px 800px at 60% -200px,#101a31 0%,var(--bg) 55%); color:var(--text);
+      font-family: ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+    /* Phone frame (optional) */
+    .app{max-width:420px; margin:0 auto; min-height:100dvh; display:flex; flex-direction:column;}/* Top status */
+.status{display:flex; align-items:center; justify-content:space-between; padding:10px 14px; font-weight:600; color:#cfd8f6; opacity:.9}
+.sig{display:flex; align-items:center; gap:8px}
+.dot{width:8px; height:8px; border-radius:50%; background:#cfd8f6}
+.battery{position:relative; width:26px; height:12px; border:2px solid #cfd8f6; border-radius:3px}
+.battery:after{content:""; position:absolute; right:-5px; top:3px; width:3px; height:6px; background:#cfd8f6; border-radius:1px}
+.battery .fill{position:absolute; inset:2px; background:#cfd8f6}
+
+/* Header */
+.topbar{display:flex; align-items:center; justify-content:space-between; padding:6px 14px 4px}
+.brand{display:flex; align-items:center; gap:10px}
+.logo{font-weight:900; font-size:28px; letter-spacing:.3px}
+.logo span{color:var(--accent)}
+.userid{font-size:12px; color:#a8b2cc; text-align:right; line-height:1.1}
+.actions{display:flex; gap:10px}
+.icon-btn{width:36px; height:36px; border-radius:10px; background:#1a243a; display:grid; place-items:center; box-shadow:var(--shadow); border:1px solid #1b2743}
+.icon-btn svg{width:18px; height:18px; opacity:.92}
+
+/* Cards */
+.card{background:linear-gradient(180deg,#131d33 0%, #0f1627 100%); border:1px solid #1b2743; border-radius:22px; padding:18px; margin:14px; box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px; font-size:16px; color:#bcd1ff; font-weight:700}
+.balance{display:flex; align-items:baseline; gap:6px; font-size:30px; font-weight:800}
+.balance .try{font-size:.75em; opacity:.95}
+
+.btn-row{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px}
+.btn{height:46px; border-radius:14px; border:1px solid #263356; background:#17213a; color:#cfe0ff; font-weight:700; letter-spacing:.2px}
+.btn.primary{background:var(--green); color:white; border:0}
+
+/* Section title */
+.section-title{margin:18px 14px 8px; color:#bcd1ff; font-weight:800}
+
+/* Asset list */
+.list{margin:0 14px; background:linear-gradient(180deg,#121a2e 0%, #0f1726 100%); border:1px solid #1b2743; border-radius:22px; overflow:hidden; box-shadow:var(--shadow)}
+.row{display:grid; grid-template-columns:auto 1fr auto auto; align-items:center; gap:14px; padding:14px 16px; border-top:1px solid var(--divider)}
+.row:first-child{border-top:none}
+.coin{display:flex; align-items:center; gap:12px}
+.coin .circle{width:40px; height:40px; border-radius:12px; display:grid; place-items:center}
+.coin h4{margin:0; font-size:16px}
+.amount{font-variant-numeric: tabular-nums; letter-spacing:.2px; color:#dfe7ff; opacity:.9}
+.plus{width:32px; height:32px; border-radius:50%; background:var(--plus); display:grid; place-items:center; font-weight:900}
+
+/* Manage accounts */
+.manage{display:flex; align-items:center; justify-content:space-between; padding:16px 18px; margin:12px 14px 26px; background:linear-gradient(180deg,#121a2e 0%, #0f1726 100%); border:1px solid #1b2743; border-radius:16px}
+.manage .left{display:flex; align-items:center; gap:12px}
+.gear{width:32px; height:32px; border-radius:10px; background:#17223a; display:grid; place-items:center}
+
+/* Bottom nav */
+.navbar{margin-top:auto; border-top:1px solid var(--divider); background:#0b1220d9; backdrop-filter: blur(6px); position:sticky; bottom:0}
+.nav{display:grid; grid-template-columns:repeat(6,1fr); gap:6px; padding:10px 8px}
+.nav .item{display:flex; flex-direction:column; align-items:center; gap:6px; font-size:11px; color:#a9b6d6}
+.nav .glyph{width:28px; height:28px; border-radius:10px; background:#17223a; display:grid; place-items:center}
+.nav .item.active .glyph{outline:2px solid #2c3e6b}
+
+/* Tiny helpers */
+.tag{display:inline-block; font-size:12px; color:#a9b6d6}
+.idrow{padding:2px 14px 8px; display:flex; justify-content:flex-end}
+.idrow span{display:block; text-align:right; line-height:1.15}
+
+/* Responsiveness */
+@media (max-width:380px){
+  .row{grid-template-columns:auto 1fr auto auto}
+  .btn-row{grid-template-columns:1fr;}
+}
+
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- Status bar -->
+    <div class="status">
+      <div>3:32</div>
+      <div class="sig">
+        <div class="dot"></div>
+        <div class="dot" style="opacity:.7"></div>
+        <div class="dot" style="opacity:.45"></div>
+        <div class="battery"><div class="fill" style="width:70%"></div></div>
+      </div>
+    </div><!-- Top bar / brand -->
+<div class="topbar">
+  <div class="brand">
+    <div class="logo"><span>1</span>win</div>
+  </div>
+  <div class="actions">
+    <button class="icon-btn" aria-label="Kapat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="Bildirim">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 5-3 8h18c0-3-3-1-3-8"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+    </button>
+  </div>
+</div>
+<div class="idrow">
+  <span class="tag">ID 328620768<br><strong style="color:#cfe0ff">dHDqaC</strong></span>
+</div>
+
+<!-- Main card -->
+<section class="card">
+  <h3>Ana hesap</h3>
+  <div class="balance"><span class="try">₺</span>2,500.00</div>
+  <div class="btn-row">
+    <button class="btn" id="withdraw">Para çek</button>
+    <button class="btn primary" id="deposit">Para yatır</button>
+  </div>
+</section>
+
+<h4 class="section-title">Casino Bonusu</h4>
+<section class="list" aria-label="Varlık listesi">
+  <!-- Row template examples -->
+  <div class="row">
+    <div class="coin">
+      <div class="circle" style="background:#1c2a47">
+        <!-- BTC -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color:#f7931a"><path d="M14 3h-3a6 6 0 0 0 0 12h3a4 4 0 1 0 0-8h-4"/></svg>
+      </div>
+      <h4>Bitcoin</h4>
+    </div>
+    <div class="amount">0,00000000</div>
+    <div class="plus" role="button" aria-label="Ekle">+</div>
+  </div>
+
+  <div class="row">
+    <div class="coin">
+      <div class="circle" style="background:#1c2a47">
+        <!-- ETH -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:#627eea"><path d="M12 2l6 10-6 4-6-4 6-10zm0 20l6-8-6 3-6-3 6 8z"/></svg>
+      </div>
+      <h4>Ethereum</h4>
+    </div>
+    <div class="amount">0,00000000</div>
+    <div class="plus" role="button" aria-label="Ekle">+</div>
+  </div>
+
+  <div class="row">
+    <div class="coin">
+      <div class="circle" style="background:#1c2a47">
+        <!-- LTC -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:#345c9c"><path d="M14 3l-3 12h5l-1 6H6l1-6h3l3-12h1z"/></svg>
+      </div>
+      <h4>Litecoin</h4>
+    </div>
+    <div class="amount">0,00000000</div>
+    <div class="plus" role="button" aria-label="Ekle">+</div>
+  </div>
+
+  <div class="row">
+    <div class="coin">
+      <div class="circle" style="background:#1c2a47">
+        <!-- USDT -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:#26a17b"><path d="M20 5H4v3h6v3.2C7.8 11.6 6 12.3 6 13.2c0 1.3 3 2.3 6 2.3s6-1 6-2.3c0-.9-1.8-1.6-4-2V8h6V5z"/></svg>
+      </div>
+      <h4>Tether USD</h4>
+    </div>
+    <div class="amount">0,00000000</div>
+    <div class="plus" role="button" aria-label="Ekle">+</div>
+  </div>
+
+  <div class="row">
+    <div class="coin">
+      <div class="circle" style="background:#1c2a47">
+        <!-- TRX -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:#eb0029"><path d="M3 4l9 17 9-13-18-4zm4.2 2.3L18 7.8l-6 8.6-4.8-10z"/></svg>
+      </div>
+      <h4>TRON</h4>
+    </div>
+    <div class="amount">0,00000000</div>
+    <div class="plus" role="button" aria-label="Ekle">+</div>
+  </div>
+
+  <div class="row">
+    <div class="coin">
+      <div class="circle" style="background:#1c2a47">
+        <!-- TON -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:#2fa4e7"><path d="M12 3l9 6-9 12L3 9l9-6zm0 4.3L6.8 9 12 16l5.2-7L12 7.3z"/></svg>
+      </div>
+      <h4>Toncoin</h4>
+    </div>
+    <div class="amount">0,00000000</div>
+    <div class="plus" role="button" aria-label="Ekle">+</div>
+  </div>
+</section>
+
+<div class="manage">
+  <div class="left">
+    <div class="gear">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06A2 2 0 1 1 7.04 3.4l.06.06c.5.5 1.22.65 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09c0 .66.39 1.26 1 1.51h.08c.6.32 1.32.17 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06c-.5.5-.65 1.22-.33 1.82V9c.25.61.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.26.39-1.51 1z"/></svg>
+    </div>
+    <div>Hesapların yönetimi</div>
+  </div>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+</div>
+
+<!-- Bottom nav -->
+<nav class="navbar">
+  <div class="nav">
+    <div class="item active"><div class="glyph">🏠</div><div class="lbl">Ana sayfa</div></div>
+    <div class="item"><div class="glyph">⚽</div><div class="lbl">Spor</div></div>
+    <div class="item"><div class="glyph">🎁</div><div class="lbl">Free Money</div></div>
+    <div class="item"><div class="glyph">🎰</div><div class="lbl">Casino</div></div>
+    <div class="item"><div class="glyph">🎮</div><div class="lbl">Live-games</div></div>
+    <div class="item"><div class="glyph">≡</div><div class="lbl">Menü</div></div>
+  </div>
+</nav>
+
+  </div>  <script>
+    // Basit etkileşimler – sadece görsel his için
+    document.querySelectorAll('.btn, .icon-btn, .plus').forEach(el=>{
+      el.addEventListener('click',()=>{
+        el.animate([{transform:'scale(1)'},{transform:'scale(.97)'},{transform:'scale(1)'}],{duration:200});
+      })
+    });
+
+    // Para yatır/çek uyarıları (örnek)
+    const toast = (msg)=>{
+      const t = document.createElement('div');
+      t.textContent = msg; t.style.position='fixed'; t.style.left='50%'; t.style.bottom='80px';
+      t.style.transform='translateX(-50%)'; t.style.background='#162448'; t.style.border='1px solid #29406e';
+      t.style.padding='10px 14px'; t.style.borderRadius='12px'; t.style.boxShadow='0 10px 30px rgba(0,0,0,.4)';
+      t.style.color='#dfe7ff'; t.style.zIndex='999'; document.body.appendChild(t);
+      setTimeout(()=> t.remove(), 1400);
+    }
+    document.getElementById('deposit').onclick=()=>toast('Para yatır – devre dışı (örnek)');
+    document.getElementById('withdraw').onclick=()=>toast('Para çek – devre dışı (örnek)');
+  </script></body>
+</html>
